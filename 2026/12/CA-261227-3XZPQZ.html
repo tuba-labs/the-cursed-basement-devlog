@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Unify the backpack and 3D character screen with drag-and-drop equipment and a quick-access hotbar</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2026-12-27T20:48:14.487126800Z">27 Dec 2026 · 20:48 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Unify the backpack and 3D character screen with drag-and-drop equipment and a quick-access hotbar</h1>
+    <div class="meta">
+      <span>CA-261227-3XZPQZ</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Your backpack now brings your 3D hero and belongings together. Open it with G, the left stick or the Backpack button to browse gear, gems, gathered finds, supplies, tools and potions.</p>
+      <p>Drag equipment onto your hero or a highlighted green slot. You can also select an item and choose a slot using touch, keyboard or gamepad. Drag worn equipment back into the grid to take it off.</p>
+      <p>Use the hotbar to hold tools during gameplay. Stack counts update as you gather and consume items, and your hero stays visible while browsing gems. On portrait screens, the item grid moves below your hero.</p>
+      
+      <figure>
+        <a href="CA-261227-3XZPQZ-1-0.png">
+          <img src="CA-261227-3XZPQZ-1-0.png" alt="The dark-plum backpack shows a Warrior wearing leather armor and a helmet beside eight equipment slots, a grid of weapons and gems, and visible stack counts.">
+        </a>
+        <figcaption>The dark-plum backpack shows a Warrior wearing leather armor and a helmet beside eight equipment slots, a grid of weapons and gems, and visible stack counts.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2026-12-27T20:48:14.166072Z">27 Dec 2026 · 20:48 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Opening the backpack displays the player&#39;s 3D hero alongside the item grid.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The unified backpack contains owned equipment, weapons, gems, gathered resources, supplies and handheld tools.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Browsing gems keeps the hero visible.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Stackable inventory items display their correct quantities without duplicate entries.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Dragging a helmet onto the hero&#39;s head equips it.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Dragging an item highlights its compatible equipment destinations.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Dropping an item onto an incompatible slot leaves the inventory unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Dragging worn equipment back into the backpack removes it from the hero.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Replacing an equipped item leaves the displaced item available in the backpack.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipping a greatsword occupies both hands while retaining displaced weapons.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Existing ring swaps, dual-wielding and shield combinations remain functional.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Other players can see confirmed equipment changes.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A player can select and use a handheld item from the hotbar with the backpack closed.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Consuming a stacked supply updates its displayed quantity.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipment can be changed using touch, keyboard and gamepad controls without requiring mouse dragging.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The character and inventory remain accessible on portrait mobile screens.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Resetting the character preserves equipment and inventory according to existing retention rules.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Existing combat and item effects remain unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The backpack introduces no gem socketing or removal actions.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
