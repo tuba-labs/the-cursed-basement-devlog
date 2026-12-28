@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Add a sack-carrying companion and make the Armory exclusively for changing class</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2026-12-28T15:14:19.471574900Z">28 Dec 2026 · 15:14 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Add a sack-carrying companion and make the Armory exclusively for changing class</h1>
+    <div class="meta">
+      <span>CA-261228-7TSWMQ</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Meet Pip, your new traveling companion. He follows you with a huge patched sack, adjusting its weight as he walks and runs. Use Interact near him to open your backpack and see your equipment.</p>
+      <p>When a real fight begins, Pip escapes through a magical portal and waits safely in the Armory. He returns when the last fight ends. Your backpack stays available throughout combat, and Pip disappears whenever you&#39;re hidden.</p>
+      <p>The Armory now focuses on its four class stands. Visit Caspar in the village market for Health and Mana potions at one silver each, alongside his three familiar potions.</p>
+      
+      <figure>
+        <a href="CA-261228-7TSWMQ-1-0.png">
+          <img src="CA-261228-7TSWMQ-1-0.png" alt="Pip in his teal traveling cap carrying a large stitched sack beside the hero at sunset.">
+        </a>
+        <figcaption>Pip in his teal traveling cap carrying a large stitched sack beside the hero at sunset.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-261228-7TSWMQ-1-1.png">
+          <img src="CA-261228-7TSWMQ-1-1.png" alt="A startled Pip clutches his sack as a glowing pink and purple portal opens beneath him.">
+        </a>
+        <figcaption>A startled Pip clutches his sack as a glowing pink and purple portal opens beneath him.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-261228-7TSWMQ-1-2.png">
+          <img src="CA-261228-7TSWMQ-1-2.png" alt="The redesigned Armory with colored runners leading to the Ninja, Warrior, Mage and Priest stands.">
+        </a>
+        <figcaption>The redesigned Armory with colored runners leading to the Ninja, Warrior, Mage and Priest stands.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2026-12-28T15:14:18.491881Z">28 Dec 2026 · 15:14 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Each player has exactly one animated helper carrying a visible sack who follows them and catches up after travel.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The helper portals into the Armory when his owner enters a duel or engages a roaming Raider.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The helper stays away throughout combat and portals back beside his owner after the last engagement ends.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Practice swings, target practice and manually drawing weapons leave the helper beside the player.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The helper preserves inventory access and item counts, does not obstruct gameplay and does not reveal a concealed owner.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Two players can enter and leave combat independently without losing, duplicating or exchanging helpers.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The Armory contains no salesman, shop counter or trading interaction, and all four class stands and portal travel still work.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The village merchants retain their existing offers, and [redacted] and Mana potions remain purchasable from Caspar under the proposed arrangement.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
