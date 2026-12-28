@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Generate randomized Rescue dungeons in the Cursed Darkness with multiplayer quests and permanent progression</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2026-12-28T19:00:29.833069700Z">28 Dec 2026 · 19:00 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Generate randomized Rescue dungeons in the Cursed Darkness with multiplayer quests and permanent progression</h1>
+    <div class="meta">
+      <span>CA-261228-LHWL8U</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Visit Jonah’s Quest Board and use Interact to start a Rescue in the Cursed Darkness. Choose Private, Public or Friends Only, or join an adventure already underway.</p>
+      <p>Explore enormous caverns connected by bridges, battle Raiders, find the golden key and light the runes in order. Each expedition has its own map, and everyone in your party shares the progress.</p>
+      <p>Free the captive, equip your Portal Seed and use Action while facing clear ground. Step through your pink portal to return home and earn 1 gold. Your companions can keep exploring until they are ready to return.</p>
+      <p>Your equipment, gems and earned coins carry over between visits.</p>
+      
+      <figure>
+        <a href="CA-261228-LHWL8U-1-0.png">
+          <img src="CA-261228-LHWL8U-1-0.png" alt="Jonah’s Rescue menu offers Private, Public and Friends Only adventures and explains the one-gold return reward.">
+        </a>
+        <figcaption>Jonah’s Rescue menu offers Private, Public and Friends Only adventures and explains the one-gold return reward.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-261228-LHWL8U-1-1.png">
+          <img src="CA-261228-LHWL8U-1-1.png" alt="A bridge lit by blue wisps leads to a golden key gate among glowing crystals in the Cursed Darkness.">
+        </a>
+        <figcaption>A bridge lit by blue wisps leads to a golden key gate among glowing crystals in the Cursed Darkness.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-261228-LHWL8U-1-2.png">
+          <img src="CA-261228-LHWL8U-1-2.png" alt="A captive explorer waits behind iron bars secured by a glowing golden lock.">
+        </a>
+        <figcaption>A captive explorer waits behind iron bars secured by a glowing golden lock.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2026-12-28T19:00:29.053417400Z">28 Dec 2026 · 19:00 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Interacting with Jonah’s Quest Board presents Rescue quests and all three access options.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Different dungeon seeds produce visibly different cavern layouts.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Reusing a seed reproduces the same dungeon layout.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Generated Rescue routes are solvable by one player, including any required keys and puzzles.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each dungeon reveals its own explored map without inheriting discoveries from another dungeon.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A Private quest cannot be joined by another player.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A Public quest can be discovered and joined from a different village server.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A friend of the creator can discover and join a Friends Only quest.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A non-friend cannot discover or join a Friends Only quest.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>An eligible late arrival enters the existing dungeon with its current quest progress.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Freeing the captive completes the rescue objective without an escort.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>New participants cannot join after the captive is freed.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each participant receives one independently usable Portal Seed.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Throwing a Portal Seed onto the ground opens a return portal and consumes the seed.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Returning through the portal ends only the returning player’s quest.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipment survives dungeon travel and joining a new server.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Earned rewards remain available after leaving and rejoining the game.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Repeated completion or reconnection does not duplicate earned rewards.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
