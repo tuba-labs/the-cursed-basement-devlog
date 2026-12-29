@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Start heroes with fitted ability gems, introduce priest-blessed jewelry and critical hits, and rebalance Berzerk</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2026-12-29T17:31:35.301998Z">29 Dec 2026 · 17:31 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Start heroes with fitted ability gems, introduce priest-blessed jewelry and critical hits, and rebalance Berzerk</h1>
+    <div class="meta">
+      <span>CA-261229-8WUHWK</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Every hero now starts with all four class abilities ready. Change ability and weapon gems for free in your backpack. Removing an ability gem disables that ability until you fit a matching gem again.</p>
+      <p>David’s introduction now leads straight to Jonah. Heroes partway through the old priest lesson can continue at the Quest Board.</p>
+      <p>Equip one ring and one necklace, then visit the village priest with a loose gem. Ruby restores health, Topaz shortens cooldowns and Sapphire increases critical damage. Choose two different blessings. You keep your gem.</p>
+      <p>Weapons and damaging abilities can now land critical hits for double damage. One-handed weapons have a 5% chance and two-handed weapons have a 10% chance. Berzerk now grants 50% more damage alongside its triple movement speed and growth.</p>
+      
+      
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2026-12-29T17:31:34.253199800Z">29 Dec 2026 · 17:31 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Each newly initialized class has all four matching ability gems fitted.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Removing an ability gem disables only its corresponding ability.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Refitting a matching gem restores the ability without visiting the priest.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A deliberately emptied ability slot remains empty after rejoining.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A new hero can progress from David to Jonah without a priest lesson.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A saved hero at the retired priest lesson can continue progression.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Players can change sword gems away from the blacksmith without a fee.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Jonah&#39;s first rescue awards the hut key even with an empty sword socket.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The village priest offers jewelry blessings instead of ability preparation.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The equipment screen supports exactly one ring slot and one necklace slot.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipping two pieces with identical blessings is rejected.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Previously owned rings remain accessible after the equipment migration.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipped blessings persist across rejoining.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A Ruby blessing restores health within its configured limits.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A Topaz blessing reduces ability recovery times within its configured limits.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A Sapphire blessing increases critical-hit damage without increasing critical chance.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Controlled rolls verify a 5% baseline critical chance for one-handed weapons.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Controlled rolls verify a 10% baseline critical chance for two-handed weapons.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>An unmodified critical hit deals twice the equivalent ordinary hit damage.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Every damaging ability is eligible for critical hits.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Active Berzerk increases damage by 50% under otherwise identical conditions.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Berzerk alone restores no health when dealing damage.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Covert retains its existing lifesteal behavior.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Loot probabilities and rewards remain unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Player-facing instructions no longer direct players to the priest for ability preparation.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
