@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Retire the Rune Chamber, introduce adaptive Rescue puzzles and let Pip kick stubborn mechanisms open</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2026-12-29T22:32:31.451030400Z">29 Dec 2026 · 22:32 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Retire the Rune Chamber, introduce adaptive Rescue puzzles and let Pip kick stubborn mechanisms open</h1>
+    <div class="meta">
+      <span>CA-261229-D8M32J</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Rescue puzzles now grow with you. The Ruined Fort, Wizard’s Cave and Shaman’s Hut each remember your progress, including practice in Lew’s lab. The old Rune Chamber has retired.</p>
+      <p>Solve puzzles consistently without mistakes to unlock tougher challenges. If you get stuck, the clues become clearer and future puzzles become easier. You can replay demonstrations as often as you like.</p>
+      <p>After five mistakes by the same player on one stage, Pip takes matters into his own hands. He points, pounds the controls with both fists and finally kicks the mechanism open for everyone.</p>
+      <p>The party still needs to free the captive and return home to collect the Rescue reward.</p>
+      
+      <figure>
+        <a href="CA-261229-D8M32J-1-0.png">
+          <img src="CA-261229-D8M32J-1-0.png" alt="Pip points at the glowing green bell control in the Shaman’s Hut.">
+        </a>
+        <figcaption>Pip points at the glowing green bell control in the Shaman’s Hut.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-261229-D8M32J-1-1.png">
+          <img src="CA-261229-D8M32J-1-1.png" alt="Pip pounds the Fort’s Check mechanism with the Watcher carvings behind him.">
+        </a>
+        <figcaption>Pip pounds the Fort’s Check mechanism with the Watcher carvings behind him.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-261229-D8M32J-1-2.png">
+          <img src="CA-261229-D8M32J-1-2.png" alt="The mounted ballista operator sees Pip kick the glowing trigger in the Wizard’s Cave.">
+        </a>
+        <figcaption>The mounted ballista operator sees Pip kick the glowing trigger in the Wizard’s Cave.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2026-12-29T22:32:30.865482200Z">29 Dec 2026 · 22:32 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Generated Rescues never select the Rune Chamber.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Lew&#39;s lab contains no Rune Chamber destination and all remaining destinations work.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each remaining puzzle becomes more challenging after sustained flawless performance.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Repeated unsuccessful attempts progressively make each puzzle easier.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Performance in one puzzle type leaves the player&#39;s other puzzle difficulty levels unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Saved difficulty levels survive leaving and rejoining the game.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Existing player saves load successfully with initial puzzle difficulty levels.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A multiplayer puzzle uses the highest participating player&#39;s difficulty for that puzzle type.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A late arrival preserves the active puzzle and its current progress.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Three failures by one player and two by another do not trigger Pip&#39;s intervention.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Completing a stage resets the failure counters for the next stage.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Replays, exploratory interactions and missed ballista shots do not increment failure counters.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A fifth failure by the same player on one stage triggers exactly one intervention.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Pip points and hammers the mechanism before kicking it, without speaking or directing anger at a player.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Pip&#39;s intervention is visible to the mounted ballista operator.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Pip&#39;s intervention opens the shared onward route in each of the three puzzle types.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>An assisted completion stops further reinforcement arrivals in reinforced rooms.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>An assisted completion still requires freeing the captive and returning home to earn the normal reward.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Studio verification includes multiplayer checks and inspected viewport captures of Pip&#39;s intervention.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
