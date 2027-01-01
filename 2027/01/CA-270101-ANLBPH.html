@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Rebalance armor and introduce Buckler, Kite and Tower shields with percentage damage reduction</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2027-01-01T19:02:08.785396600Z">1 Jan 2027 · 19:02 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Rebalance armor and introduce Buckler, Kite and Tower shields with percentage damage reduction</h1>
+    <div class="meta">
+      <span>CA-270101-ANLBPH</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Build your own defense with armor and shields. Each Leather piece reduces incoming damage by 5%, Chainmail by 10% and Full Plate by 15%. Mix any pieces your Hero can wear.</p>
+      <p>Visit David the Blacksmith and choose Weapons to find the Buckler, Kite Shield and Tower Shield. Equip one alongside a one-handed weapon in Pip’s Backpack for 20%, 25% or 30% extra protection. Every shield also doubles Warrior Dash damage.</p>
+      <p>A Warrior in Full Plate with a Tower Shield takes just 25 damage from a regular 100-damage hit. Ninjas can now carry Bucklers and Kite Shields, while Priests can wear Leather and carry a Buckler.</p>
+      <p>Boutique suits follow your Hero’s class. Flame Knight reaches 75% protection with a one-handed weapon and a free off hand. Your existing Round Shields are now Bucklers, and equipment your class can no longer wear returns to your shared inventory.</p>
+      
+      <figure>
+        <a href="CA-270101-ANLBPH-1-0.png">
+          <img src="CA-270101-ANLBPH-1-0.png" alt="A masked Priest carries a round wooden Buckler with a metal rim and central boss.">
+        </a>
+        <figcaption>A masked Priest carries a round wooden Buckler with a metal rim and central boss.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-270101-ANLBPH-1-1.png">
+          <img src="CA-270101-ANLBPH-1-1.png" alt="A Ninja pairs a light crossbow with a pointed blue Kite Shield decorated with gold wings and a glowing turquoise gem.">
+        </a>
+        <figcaption>A Ninja pairs a light crossbow with a pointed blue Kite Shield decorated with gold wings and a glowing turquoise gem.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-270101-ANLBPH-1-2.png">
+          <img src="CA-270101-ANLBPH-1-2.png" alt="A Warrior carries a tall crimson Tower Shield with golden battlements and a raised castle gate.">
+        </a>
+        <figcaption>A Warrior carries a tall crimson Tower Shield with golden battlements and a raised castle gate.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2027-01-01T19:02:08.036836Z">1 Jan 2027 · 19:02 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Each Leather piece provides 5%, each Chainmail piece 10% and each Full Plate piece 15% damage reduction.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Buckler provides 20%, Kite 25% and Tower 30% damage reduction independently of worn armor.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Priests can equip Leather and Buckler but cannot equip Chainmail, Full Plate, Kite or Tower.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Ninjas can equip Leather, Chainmail, Buckler and Kite with compatible weapons.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Only Warriors can equip Full Plate and Tower shields.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A 100-damage hit deals 65 damage against complete Leather with Buckler, 45 against Chainmail with Kite and 25 against Full Plate with Tower, without other modifiers.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A Warrior wearing complete Leather with a Tower shield receives 45% damage reduction.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equivalent melee, ranged and magical hits receive the same equipment reduction.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Boutique suits provide 45%, 30%, 15% and 0% protection for Warrior, Ninja, Priest and Mage respectively before shields.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Flame Knight with an eligible free off hand receives exactly 75% total reduction.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipping a Buckler with Flame Knight results in 65% total reduction without stacking the built-in shield.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Every shield retains the double Warrior Dash damage bonus.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Switching to a two-handed weapon removes the equipped shield&#39;s defensive contribution.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Existing Round Shields become Bucklers without losing or duplicating ownership.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>All three shields have distinguishable equipped models and accurate equipment previews.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Changing classes or loading an existing save cannot retain ineligible equipment bonuses.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
