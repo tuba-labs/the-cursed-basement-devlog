@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Disable regular weapon attacks during Faith and land the Priest when using an item</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2027-01-01T17:30:08.641676200Z">1 Jan 2027 · 17:30 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Disable regular weapon attacks during Faith and land the Priest when using an item</h1>
+    <div class="meta">
+      <span>CA-270101-6MBTFU</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Faith still lets the Priest fly indefinitely at triple speed while immune to damage. You can drop two to four light bombs depending on your gem.</p>
+      <p>After the last bomb, pressing Attack keeps you airborne without firing a weapon or spending ammunition. The combat display now tells you when to land, including during duels.</p>
+      <p>Use Faith again, successfully cast another spell or use an item to land. Potions appear on your hotbar during flight. Selecting an item or attempting an unavailable action leaves you flying.</p>
+      
+      <figure>
+        <a href="CA-270101-6MBTFU-1-0.png">
+          <img src="CA-270101-6MBTFU-1-0.png" alt="The winged Priest hovers above the village after dropping the last light bomb. The combat bar shows No orbs left · Land to use weapons and the Stop Faith button.">
+        </a>
+        <figcaption>The winged Priest hovers above the village after dropping the last light bomb. The combat bar shows No orbs left · Land to use weapons and the Stop Faith button.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2027-01-01T17:30:07.889647400Z">1 Jan 2027 · 17:30 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>Faith retains its existing flight, immunity, movement speed and light bomb behaviour.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>After the final bomb, repeated regular attack inputs cause no attacks, weapon damage, ammunition consumption or landing.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Successfully casting another spell or manually stopping Faith ends flight and starts normal recovery.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Successfully using a potion or held supply ends Faith and applies the item&#39;s effect exactly once.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equipping an item, rejected item uses and failed spell casts leave Faith active.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Regular attacks become available again after landing, and combat prompts accurately reflect their availability during flight.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
