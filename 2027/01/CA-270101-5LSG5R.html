@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Enable single-color gem specialization with independent spell scaling and preferred gem drops</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2027-01-01T20:10:30.724440400Z">1 Jan 2027 · 20:10 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Enable single-color gem specialization with independent spell scaling and preferred gem drops</h1>
+    <div class="meta">
+      <span>CA-270101-5LSG5R</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Specialize your Hero in your favorite gem color. Ordinary weapons now use the combined power of all four gems, so concentrating your upgrades keeps the same weapon damage as spreading them evenly.</p>
+      <p>Each ability gains damage from its own color at a steady rate, even beyond power 100. Sapphire strengthens Berzerk and Convert attacks, while Topaz strengthens Akido attacks during their active periods.</p>
+      <p>Open Shared gems with V or R3, or select Gems in your Backpack. Choose a preferred color to receive it on half of successful monster gem drops. Choose another color whenever you like, or press Clear to restore equal odds.</p>
+      <p>Your preference carries across classes and sessions. Monster drop frequency and stack sizes stay the same. In a party, the Hero who defeats the monster determines the color preference.</p>
+      
+      <figure>
+        <a href="CA-270101-5LSG5R-1-0.png">
+          <img src="CA-270101-5LSG5R-1-0.png" alt="The Mage&#39;s Backpack shows Ruby selected for 50% of monster gem drops, the other three colors at 16.67% each, and a Clear button.">
+        </a>
+        <figcaption>The Mage&#39;s Backpack shows Ruby selected for 50% of monster gem drops, the other three colors at 16.67% each, and a Clear button.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2027-01-01T20:10:29.548836Z">1 Jan 2027 · 20:10 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>A level-one Hero with gem powers 280/40/40/40 deals the same ordinary sword damage as one with 100/100/100/100.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Increasing total gem investment increases ordinary weapon damage regardless of the upgraded color.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Increasing Ruby power leaves Warrior Dash and Boomerang damage unchanged at otherwise identical settings.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each damaging ability gains the same absolute damage per matching power point across quality thresholds and above power 100.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Every class retains its existing ability-to-gem color assignments.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Berzerk gains additional attack damage from Sapphire only while active.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Akido gains additional attack damage from Topaz only while active.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Convert gains additional attack damage from Sapphire only while active.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Upgrade previews match actual combat damage under equivalent conditions.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Encounter strength calculations reflect the revised weapon and ability damage.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Players can select, change and clear their preferred gem color.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Statistical checks show 50% preferred-color drops and approximately 16.67% for each remaining color.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Clearing the preference restores a 25% probability for each color.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Selecting a preferred color leaves overall monster gem drop frequency unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Successful gem drops retain their existing level-based stack quantities.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Equal-investment combat comparisons cover specialized and balanced builds for all four Hero classes.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
