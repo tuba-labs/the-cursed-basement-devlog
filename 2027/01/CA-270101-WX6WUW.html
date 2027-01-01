@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Build a standalone Windows balance simulator for Hero progression, real-time combat and the game economy</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2027-01-01T01:18:49.735264600Z">1 Jan 2027 · 01:18 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Build a standalone Windows balance simulator for Hero progression, real-time combat and the game economy</h1>
+    <div class="meta">
+      <span>CA-270101-WX6WUW</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Balance Lab is a standalone Windows application for exploring Hero progression, combat and the adventure economy. Run Warrior, Mage, Priest and Ninja through Rescue, Hunt and Defend without opening Roblox Studio.</p>
+      <p>Start with a quick experiment or a 100-hour study. Adjust player behavior, training priorities, individual ability rules and balance formulas. Preview the curves, then compare experiments using matching random seeds.</p>
+      <p>Interactive charts and downloadable reports show progression, deaths, gold, diamonds, gem improvements and ability contributions. Pause a batch when needed and return to saved results through History.</p>
+      <p>The simulator uses game-derived calculations alongside simplified encounter and player models. Experiments leave live gameplay unchanged.</p>
+      
+      <figure>
+        <a href="CA-270101-WX6WUW-1-0.png">
+          <img src="CA-270101-WX6WUW-1-0.png" alt="Balance Lab compares six-hour Hero progression across four classes and two rule sets, with trainer affordability and individual run results.">
+        </a>
+        <figcaption>Balance Lab compares six-hour Hero progression across four classes and two rule sets, with trainer affordability and individual run results.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-270101-WX6WUW-1-1.png">
+          <img src="CA-270101-WX6WUW-1-1.png" alt="The balance formula editor previews an edited XP requirement against the game baseline through level 110.">
+        </a>
+        <figcaption>The balance formula editor previews an edited XP requirement against the game baseline through level 110.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2027-01-01T01:18:49.057747200Z">1 Jan 2027 · 01:18 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>The delivered Windows application launches and runs simulations without Roblox Studio.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The repository contains the simulator source, tests and reproducible build instructions.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The runnable application and usage instructions are available in the requested simulator directory.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Users can configure, save and reload experiments through the graphical interface.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Users can edit balance formulas and preview their resulting curves.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Identical configurations and seeds reproduce simulation results.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>All four Hero classes and three regular adventure types are selectable.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The agreed excluded economic systems contribute no income or expenditure.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Accelerated combat preserves simulated attack, movement and cooldown timing.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each of the 16 abilities follows individually configurable usage rules.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The ordinary Priest profile avoids repeated combat flight.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Ability reports distinguish effective damage, indirect contributions and overkill without double-counting.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Reports contain the selected time checkpoints and per-level progression measurements.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Reports quantify trainer affordability, gold accumulation, gem progression and diamonds earned.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>The simulator measures progress toward level 100 within 100 gameplay hours.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Users can compare rule sets using interactive charts and percentile distributions.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Simulation batches can be paused and resumed without losing completed results.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Reports can be exported to a user-selected directory.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Studio validation documents agreement and discrepancies with representative gameplay.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>A performance benchmark reports achieved simulation throughput.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Production game balance remains unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
