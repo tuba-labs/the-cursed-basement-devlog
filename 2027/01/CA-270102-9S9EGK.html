@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="canai-revision" content="1">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'">
+  <title>Make Ki summon actual clones of the player behind every affected enemy</title>
+  <link rel="stylesheet" href="../../blog.css">
+</head>
+<body>
+<nav><a href="../../index.html">Development log</a><span>Project updates</span></nav>
+<main>
+  
+  
+  <article>
+    <div class="meta">
+      <span>Published <time datetime="2027-01-02T03:20:10.031233Z">2 Jan 2027 · 03:20 UTC</time></span>
+      <strong class="TESTING">In testing</strong>
+    </div>
+    <h1>Make Ki summon actual clones of the player behind every affected enemy</h1>
+    <div class="meta">
+      <span>CA-270102-9S9EGK</span>
+      
+    </div>
+    <section>
+      <h2>What changed</h2>
+      <p>Ki now summons full-sized copies of your Ninja behind every enemy caught in the spell. Each copy wears your current outfit and armor.</p>
+      <p>Aim Ki at a group and watch your clones appear at ground level, thrust their katanas together and vanish in a flash. The healing and flashbang stun work as before.</p>
+      <p>You can also watch the new animation in the Ninja Hero gallery.</p>
+      
+      <figure>
+        <a href="CA-270102-9S9EGK-1-0.png">
+          <img src="CA-270102-9S9EGK-1-0.png" alt="The casting Ninja watches two matching clones stab Raiders from opposite sides of the training field.">
+        </a>
+        <figcaption>The casting Ninja watches two matching clones stab Raiders from opposite sides of the training field.</figcaption>
+      </figure>
+      <figure>
+        <a href="CA-270102-9S9EGK-1-1.png">
+          <img src="CA-270102-9S9EGK-1-1.png" alt="A masked Ninja clone grips its katana with both hands and thrusts into a Raider&#39;s back.">
+        </a>
+        <figcaption>A masked Ninja clone grips its katana with both hands and thrusts into a Raider&#39;s back.</figcaption>
+      </figure>
+      <h3>Testing · Iteration 1</h3>
+      <details class="update">
+        <summary class="meta">
+          <time datetime="2027-01-02T03:20:08.974549800Z">2 Jan 2027 · 03:20 UTC</time>
+          <strong class="TESTING">In testing</strong>
+        </summary>
+        <ul>
+          <li>
+            <span>An ordinary Ki cast produces one recognizable full-sized replica of the casting Ninja per eligible enemy, including the player&#39;s equipped outfit and armor.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each clone appears behind its enemy relative to that enemy&#39;s facing direction, without dropping from above.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Each clone visibly performs one coordinated katana stab and disappears after striking.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Enemies facing different directions receive correctly positioned clones during the same cast.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>Existing Ki damage, healing, flashbang stun, targeting and Double Ability behavior remain unchanged.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+          <li>
+            <span>No clone or detached weapon remains after the effect finishes or is cancelled.</span>
+            <strong class="NOT_TESTED">Not tested</strong>
+          </li>
+        </ul>
+        
+        
+      </details>
+    </section>
+  </article>
+  
+</main>
+<footer>
+  <a href="../../index.html">All updates</a>
+  <small>Created with <a href="https://www.tubalabs.org/Canai2/">Canai</a></small>
+  <a href="#">Back to top ↑</a>
+</footer>
+</body>
+</html>
